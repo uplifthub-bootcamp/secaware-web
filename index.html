@@ -3,14 +3,19 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>SecAware</title>
-    <link rel="stylesheet" href="css/styles.css">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; form-action 'self'; base-uri 'none'">
+    <title>Courses · SecAware</title>
+    <link rel="icon" href="/favicon.svg">
+    <link rel="stylesheet" href="/css/styles.css">
+    <script type="module" src="/js/pages/plain.js"></script>
   </head>
   <body>
-    <main>
-      <h1>SecAware</h1>
-      <p>Short courses on staying safe online. Coming soon.</p>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header id="site-header" class="site-header"></header>
+    <main id="main" class="page" tabindex="-1">
+      <h1>Short courses on staying safe online</h1>
+      <p>Courses will be listed here.</p>
     </main>
-    <script src="js/app.js" type="module"></script>
+    <footer id="site-footer" class="site-footer"></footer>
   </body>
 </html>
